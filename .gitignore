@@ -1,0 +1,36 @@
+# Model files
+models/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Label encoder & pickle files 
+*.pkl
+*.pickle
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.venv/
+*.egg-info/
+
+# Environment variables 
+.env
+.env.local
+.env.production
+
+# Docker
+*.log
+
+
+# Result 
+result/
